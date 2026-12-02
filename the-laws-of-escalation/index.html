@@ -1,11 +1,1255 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+
   <title>The Laws of Escalation | Narrative Forces</title>
+
+  <meta
+    name="description"
+    content="The Laws of Escalation by A. E. Genovese. Volume I of The Narrative Forces Doctrine identifies eight laws that explain how Escalation works, why it sometimes fails, and what makes the difference."
+  />
+
+  <link
+    rel="canonical"
+    href="https://thenarrativeforces.com/the-laws-of-escalation/"
+  />
+
+  <!-- SOCIAL PREVIEW -->
+
+  <meta property="og:type" content="website" />
+
+  <meta
+    property="og:title"
+    content="The Laws of Escalation | A. E. Genovese"
+  />
+
+  <meta
+    property="og:description"
+    content="Escalation is more than rising conflict, danger, or intensity. Discover the eight laws of a Force already at work in narrative and life itself."
+  />
+
+  <meta
+    property="og:url"
+    content="https://thenarrativeforces.com/the-laws-of-escalation/"
+  />
+
+  <meta
+    property="og:image"
+    content="https://thenarrativeforces.com/assets/covers/the-laws-of-escalation.webp"
+  />
+
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- FONTS -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600;1,700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --ivory: #f3efe6;
+      --black: #111111;
+      --muted: #6d6961;
+      --rule: #c9c2b6;
+      --escalation: #9e1b1b;
+      --max-width: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--ivory);
+      color: var(--black);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus-visible {
+      opacity: 0.6;
+    }
+
+    /* SITE HEADER */
+
+    .site-header {
+      width: min(var(--max-width), calc(100% - 48px));
+      margin: 0 auto;
+      padding: 30px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      border-bottom: 1px solid var(--black);
+    }
+
+    .site-title {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    main {
+      width: min(var(--max-width), calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    /* GENERAL SECTIONS */
+
+    .section {
+      padding: 72px 0;
+      border-bottom: 1px solid var(--black);
+    }
+
+    .section-grid {
+      display: grid;
+      grid-template-columns: minmax(160px, 1fr) minmax(0, 3fr);
+      gap: 60px;
+    }
+
+    .section-label {
+      margin: 0;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .section-content {
+      min-width: 0;
+      max-width: 760px;
+    }
+
+    .section-content h2 {
+      margin: 0;
+      font-family:
+        "Cormorant Garamond",
+        Georgia,
+        "Times New Roman",
+        serif;
+      font-size: clamp(38px, 4.8vw, 60px);
+      font-weight: 400;
+      line-height: 1.02;
+      letter-spacing: -0.025em;
+    }
+
+    .section-content p {
+      max-width: 680px;
+      margin: 28px 0 0;
+      font-family:
+        "Cormorant Garamond",
+        Georgia,
+        "Times New Roman",
+        serif;
+      font-size: 22px;
+      line-height: 1.5;
+    }
+
+    .text-link {
+      display: inline-block;
+      margin-top: 34px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid currentColor;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    /* VOLUME HERO */
+
+    .volume-hero {
+      padding: 54px 0 76px;
+      border-bottom: 1px solid var(--black);
+    }
+
+    .volume-label {
+      margin: 0 0 42px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .volume-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.6fr);
+      gap: clamp(40px, 6vw, 90px);
+      align-items: center;
+    }
+
+    .volume-cover {
+      margin: 0;
+      width: 100%;
+      max-width: 370px;
+    }
+
+    .volume-cover img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .volume-identity {
+      min-width: 0;
+    }
+
+    .volume-number {
+      margin: 0 0 22px;
+      color: var(--escalation);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .volume-title {
+      margin: 0;
+      font-family:
+        "Cinzel",
+        "Times New Roman",
+        serif;
+      font-weight: 500;
+      line-height: 1.05;
+      text-transform: uppercase;
+    }
+
+    .volume-title-frame {
+      display: block;
+      font-size: clamp(30px, 3.5vw, 48px);
+      letter-spacing: 0.025em;
+    }
+
+    .volume-title-force {
+      display: block;
+      margin-top: 10px;
+      color: var(--escalation);
+      font-size: clamp(38px, 5vw, 68px);
+      letter-spacing: 0.015em;
+    }
+
+    .volume-subtitle {
+      margin: 20px 0 0;
+      font-family:
+        "Cinzel",
+        "Times New Roman",
+        serif;
+      font-size: clamp(14px, 1.5vw, 19px);
+      font-weight: 400;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    .volume-author {
+      margin: 36px 0 0;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .volume-series {
+      margin: 24px 0 0;
+      font-family:
+        "Cormorant Garamond",
+        Georgia,
+        "Times New Roman",
+        serif;
+      font-size: 23px;
+      line-height: 1.4;
+    }
+
+    .volume-release {
+      max-width: 480px;
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid var(--rule);
+    }
+
+    .release-status {
+      margin: 0;
+      font-family:
+        "Cormorant Garamond",
+        Georgia,
+        "Times New Roman",
+        serif;
+      font-size: 25px;
+      font-weight: 500;
+      line-height: 1.3;
+    }
+
+    .release-link {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 14px 25px;
+      border: 1px solid var(--black);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      transition:
+        background 0.2s ease,
+        color 0.2s ease;
+    }
+
+    .release-link:hover,
+    .release-link:focus-visible {
+      background: var(--black);
+      color: var(--ivory);
+      opacity: 1;
+    }
+
+    /* VOLUME DESCRIPTION */
+
+    .volume-description {
+      max-width: 760px;
+    }
+
+    .volume-description p {
+      max-width: 700px;
+      margin: 0;
+      font-family:
+        "Cormorant Garamond",
+        Georgia,
+        "Times New Roman",
+        serif;
+      font-size: 23px;
+      font-weight: 400;
+      line-height: 1.5;
+    }
+
+    .volume-description p + p {
+      margin-top: 24px;
+    }
+
+    .volume-description strong {
+      font-weight: 600;
+    }
+
+    /* AVAILABILITY */
+
+    #availability {
+      scroll-margin-top: 30px;
+    }
+
+    .availability-intro {
+      margin-bottom: 38px;
+    }
+
+    .availability-intro h2 {
+      font-size: clamp(38px, 4.8vw, 60px);
+    }
+
+    .availability-intro p {
+      margin-top: 18px;
+    }
+
+    .edition-group + .edition-group {
+      margin-top: 48px;
+    }
+
+    .edition-group-title {
+      margin: 0 0 20px;
+      font-family:
+        "Cormorant Garamond",
+        Georgia,
+        "Times New Roman",
+        serif;
+      font-size: 31px;
+      font-weight: 500;
+      line-height: 1.15;
+    }
+
+    .edition {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 24px;
+      align-items: center;
+      padding: 24px 0;
+      border-top: 1px solid var(--rule);
+    }
+
+    .edition:last-child {
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .edition-name {
+      margin: 0;
+      font-family:
+        "Cormorant Garamond",
+        Georgia,
+        "Times New Roman",
+        serif;
+      font-size: 27px;
+      font-weight: 500;
+      line-height: 1.15;
+    }
+
+    .edition-price {
+      margin: 8px 0 0;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .edition-isbn {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 0.015em;
+      line-height: 1.5;
+    }
+
+    .edition-purchase {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 14px 22px;
+    }
+
+    .edition-status {
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      line-height: 1.5;
+      text-transform: uppercase;
+      text-align: right;
+    }
+
+    .purchase-link {
+      display: inline-block;
+      padding-bottom: 3px;
+      border-bottom: 1px solid currentColor;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .availability-note {
+      margin: 24px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    /* PUBLICATION DETAILS */
+
+    .publication-details {
+      margin-top: 42px;
+      padding-top: 26px;
+      border-top: 1px solid var(--rule);
+    }
+
+    .publication-details dl {
+      margin: 0;
+    }
+
+    .publication-detail {
+      display: grid;
+      grid-template-columns: minmax(100px, 0.7fr) minmax(0, 1.3fr);
+      gap: 20px;
+      padding: 8px 0;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .publication-detail dt {
+      color: var(--muted);
+    }
+
+    .publication-detail dd {
+      margin: 0;
+    }
+
+    /* EVIDENCE */
+
+    .evidence-intro h2 {
+      font-size: clamp(34px, 4vw, 52px);
+    }
+
+    .evidence-intro p {
+      max-width: 700px;
+    }
+
+    /* FOLLOW */
+
+    .follow-intro {
+      max-width: 760px;
+    }
+
+    .follow-intro h2 {
+      font-size: clamp(38px, 4.8vw, 60px);
+    }
+
+    .follow-copy {
+      max-width: 680px !important;
+    }
+
+    .subscribe-embed {
+      width: 100%;
+      max-width: 480px;
+      margin-top: 28px;
+      overflow: hidden;
+    }
+
+    .subscribe-embed iframe {
+      display: block;
+      width: 100%;
+      max-width: 480px;
+      height: 150px;
+      border: 0;
+      background: transparent;
+    }
+
+    /* FOOTER */
+
+    .site-footer {
+      width: min(var(--max-width), calc(100% - 48px));
+      margin: 0 auto;
+      padding: 38px 0 48px;
+      display: flex;
+      justify-content: space-between;
+      gap: 32px;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    .footer-right {
+      text-align: right;
+    }
+
+    /* TABLET */
+
+    @media (min-width: 761px) and (max-width: 1000px) {
+      .volume-grid {
+        gap: 40px;
+      }
+
+      .volume-title-force {
+        font-size: clamp(36px, 5vw, 50px);
+      }
+
+      .section-grid {
+        grid-template-columns: minmax(130px, 1fr) minmax(0, 3fr);
+        gap: 40px;
+      }
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 760px) {
+      .site-header {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .site-nav {
+        width: 100%;
+        gap: 18px;
+        flex-wrap: wrap;
+      }
+
+      .volume-hero {
+        padding: 42px 0 58px;
+      }
+
+      .volume-label {
+        margin-bottom: 32px;
+      }
+
+      .volume-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .volume-cover {
+        width: min(72%, 320px);
+        margin: 0 auto;
+      }
+
+      .volume-identity {
+        text-align: center;
+      }
+
+      .volume-number {
+        margin-bottom: 18px;
+      }
+
+      .volume-title-frame {
+        font-size: clamp(29px, 6vw, 42px);
+      }
+
+      .volume-title-force {
+        font-size: clamp(34px, 8.2vw, 58px);
+      }
+
+      .volume-subtitle {
+        font-size: 15px;
+      }
+
+      .volume-author {
+        margin-top: 28px;
+      }
+
+      .volume-series {
+        font-size: 22px;
+      }
+
+      .volume-release {
+        margin: 28px auto 0;
+      }
+
+      .section {
+        padding: 58px 0;
+      }
+
+      .section-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .volume-description p {
+        font-size: 22px;
+        line-height: 1.5;
+      }
+
+      .volume-description p + p {
+        margin-top: 22px;
+      }
+
+      .edition-group + .edition-group {
+        margin-top: 40px;
+      }
+
+      .edition {
+        gap: 18px;
+      }
+
+      .edition-name {
+        font-size: 25px;
+      }
+
+      .edition-purchase {
+        gap: 12px;
+      }
+
+      .subscribe-embed,
+      .subscribe-embed iframe {
+        max-width: 100%;
+      }
+
+      .site-footer {
+        flex-direction: column;
+      }
+
+      .footer-right {
+        text-align: left;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .site-header,
+      main,
+      .site-footer {
+        width: calc(100% - 36px);
+      }
+
+      .volume-cover {
+        width: min(76%, 280px);
+      }
+
+      .volume-title-force {
+        font-size: clamp(27px, 8.2vw, 39px);
+      }
+
+      .volume-subtitle {
+        font-size: 13px;
+      }
+
+      .volume-series {
+        font-size: 21px;
+      }
+
+      .volume-description p {
+        font-size: 21px;
+      }
+
+      .edition {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .edition-purchase {
+        justify-content: flex-start;
+      }
+
+      .edition-status {
+        text-align: left;
+      }
+
+      .publication-detail {
+        gap: 14px;
+        font-size: 12px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-  <h1>The Laws of Escalation</h1>
+
+  <!-- SITE HEADER -->
+
+  <header class="site-header">
+
+    <a class="site-title" href="/">
+      Narrative Forces
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="/#forces">Forces</a>
+      <a href="/evidence/">Evidence</a>
+      <a href="/about/">About</a>
+      <a href="/#follow">Follow</a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- VOLUME HERO -->
+
+    <section class="volume-hero">
+
+      <p class="volume-label">
+        The Volumes
+      </p>
+
+      <div class="volume-grid">
+
+        <figure class="volume-cover">
+
+          <img
+            src="/assets/covers/the-laws-of-escalation.webp"
+            alt="The Laws of Escalation: A Narrative Force, Volume I, by A. E. Genovese. Black cover with ivory typography and red Escalation lettering."
+            fetchpriority="high"
+          />
+
+        </figure>
+
+        <div class="volume-identity">
+
+          <p class="volume-number">
+            Volume I
+          </p>
+
+          <h1 class="volume-title">
+
+            <span class="volume-title-frame">
+              The Laws of
+            </span>
+
+            <span class="volume-title-force">
+              Escalation
+            </span>
+
+          </h1>
+
+          <p class="volume-subtitle">
+            A Narrative Force
+          </p>
+
+          <p class="volume-author">
+            A. E. Genovese
+          </p>
+
+          <p class="volume-series">
+            Volume I of The Narrative Forces Doctrine.
+          </p>
+
+          <div class="volume-release">
+
+            <!-- UPDATE ON RELEASE DAY -->
+
+            <p class="release-status">
+              Available December 15, 2026.
+            </p>
+
+            <a
+              class="release-link"
+              href="#availability"
+            >
+              Explore Editions
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- VOLUME DESCRIPTION -->
+
+    <section class="section">
+
+      <div class="section-grid">
+
+        <h2 class="section-label">
+          The Volume
+        </h2>
+
+        <div class="volume-description">
+
+          <p>
+            A disagreement spirals out of control and ends a marriage.
+            A political crisis erupts into an all-out war. Even a victory
+            can solve one problem and create a crisis no one sees coming.
+          </p>
+
+          <p>
+            We recognize Escalation when we see it.
+          </p>
+
+          <p>
+            <em>But do we understand how it works?</em>
+          </p>
+
+          <p>
+            Escalation is more than rising conflict, danger, or intensity.
+            It is a Force with its own progression, one that can’t be
+            rendered simply by “raising the stakes” or making
+            circumstances worse.
+          </p>
+
+          <p>
+            <strong>The Laws of Escalation</strong> identifies the eight
+            laws that explain how pressure compounds, possibilities narrow,
+            and consequences accumulate until the way things were is no
+            longer the way things can be.
+          </p>
+
+          <p>
+            Drawing on narratives separated by centuries, A. E. Genovese
+            traces these Laws across full arcs, individual sequences,
+            and single scenes, revealing how Escalation happens, why it
+            sometimes fails, and what makes the difference.
+          </p>
+
+          <p>
+            These Laws aren’t another formula for writing stories.
+            They reveal how circumstances change beneath the events
+            we see, and why some situations escalate while others don't.
+          </p>
+
+          <p>
+            Stories give us a way to see Escalation more clearly, but it
+            doesn’t stop on the page. The same Force is at play in
+            marriages, negotiations, institutions, political crises,
+            natural disasters, and wars. We live through its effects,
+            often without recognizing how much our circumstances are
+            changing, or what those changes will mean.
+          </p>
+
+          <p>
+            <strong>The Narrative Forces Doctrine</strong> gives us a
+            new way to understand the stories we tell, the events we
+            witness, and the circumstances we live through.
+          </p>
+
+          <p>
+            Escalation has always been there.
+          </p>
+
+          <p>
+            Now we can see how it works.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- AVAILABILITY -->
+
+    <section class="section" id="availability">
+
+      <div class="section-grid">
+
+        <p class="section-label">
+          Availability
+        </p>
+
+        <div class="section-content">
+
+          <div class="availability-intro">
+
+            <h2>
+              Editions
+            </h2>
+
+            <!-- UPDATE ON RELEASE DAY -->
+
+            <p>
+              Print and PDF editions available December 15, 2026.
+            </p>
+
+          </div>
+
+          <!-- PRINT EDITIONS -->
+
+          <div class="edition-group">
+
+            <h3 class="edition-group-title">
+              Print Editions
+            </h3>
+
+            <!-- PAPERBACK -->
+
+            <div class="edition">
+
+              <div class="edition-info">
+
+                <h4 class="edition-name">
+                  Paperback
+                </h4>
+
+                <div class="edition-price">
+                  $19.99 USD
+                </div>
+
+                <div class="edition-isbn">
+                  ISBN 979-8-954801-00-2
+                </div>
+
+              </div>
+
+              <div class="edition-purchase">
+
+                <!--
+                  RELEASE DAY:
+                  Replace the status below with verified
+                  Amazon and Barnes & Noble purchase links.
+                -->
+
+                <span class="edition-status">
+                  Coming December 15
+                </span>
+
+              </div>
+
+            </div>
+
+            <!-- HARDCOVER -->
+
+            <div class="edition">
+
+              <div class="edition-info">
+
+                <h4 class="edition-name">
+                  Hardcover
+                </h4>
+
+                <div class="edition-price">
+                  $29.99 USD
+                </div>
+
+                <div class="edition-isbn">
+                  ISBN 979-8-954801-01-9
+                </div>
+
+              </div>
+
+              <div class="edition-purchase">
+
+                <!--
+                  RELEASE DAY:
+                  Replace the status below with verified
+                  Amazon and Barnes & Noble purchase links.
+                -->
+
+                <span class="edition-status">
+                  Coming December 15
+                </span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- DIGITAL EDITIONS -->
+
+          <div class="edition-group">
+
+            <h3 class="edition-group-title">
+              Digital Editions
+            </h3>
+
+            <!-- PDF EBOOK -->
+
+            <div class="edition">
+
+              <div class="edition-info">
+
+                <h4 class="edition-name">
+                  PDF eBook
+                </h4>
+
+                <div class="edition-price">
+                  $12.99 USD
+                </div>
+
+                <div class="edition-isbn">
+                  ISBN 979-8-954801-02-6
+                </div>
+
+              </div>
+
+              <div class="edition-purchase">
+
+                <!--
+                  RELEASE DAY:
+                  Remove the status below and uncomment
+                  the Gumroad purchase link after verifying
+                  that the product is published.
+                -->
+
+                <span class="edition-status">
+                  Coming December 15
+                </span>
+
+                <!--
+                <a
+                  class="purchase-link"
+                  href="https://darkcommercial.gumroad.com/l/laws_of_escalation"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Gumroad
+                </a>
+                -->
+
+              </div>
+
+            </div>
+
+            <!-- KINDLE -->
+
+            <div class="edition">
+
+              <div class="edition-info">
+
+                <h4 class="edition-name">
+                  Kindle
+                </h4>
+
+                <div class="edition-price">
+                  $12.99 USD
+                </div>
+
+              </div>
+
+              <div class="edition-purchase">
+
+                <!--
+                  Activate once the Kindle edition
+                  is available through Amazon KDP.
+                -->
+
+                <span class="edition-status">
+                  Forthcoming
+                </span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="availability-note">
+            Prices shown are US list prices. Retailer prices and
+            availability may vary.
+          </div>
+
+          <!-- PUBLICATION DETAILS -->
+
+          <div class="publication-details">
+
+            <dl>
+
+              <div class="publication-detail">
+                <dt>Author</dt>
+                <dd>A. E. Genovese</dd>
+              </div>
+
+              <div class="publication-detail">
+                <dt>Series</dt>
+                <dd>The Narrative Forces Doctrine</dd>
+              </div>
+
+              <div class="publication-detail">
+                <dt>Volume</dt>
+                <dd>I</dd>
+              </div>
+
+              <div class="publication-detail">
+                <dt>Publisher</dt>
+                <dd>Dark Commercial, LLC</dd>
+              </div>
+
+              <div class="publication-detail">
+                <dt>Publication</dt>
+                <dd>December 15, 2026</dd>
+              </div>
+
+              <div class="publication-detail">
+                <dt>Language</dt>
+                <dd>English</dd>
+              </div>
+
+            </dl>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- EVIDENCE -->
+
+    <section class="section">
+
+      <div class="section-grid">
+
+        <p class="section-label">
+          Evidence
+        </p>
+
+        <div class="section-content evidence-intro">
+
+          <h2>
+            Beyond the volume.
+          </h2>
+
+          <p>
+            Further investigations into Escalation, its principles,
+            and its operation in narrative and life.
+          </p>
+
+          <a class="text-link" href="/evidence/">
+            View Evidence
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- FOLLOW -->
+
+    <section class="section" id="follow">
+
+      <div class="section-grid">
+
+        <p class="section-label">
+          Follow
+        </p>
+
+        <div class="section-content follow-intro">
+
+          <h2>
+            The examination continues.
+          </h2>
+
+          <p class="follow-copy">
+            Receive new Evidence and announcements.
+          </p>
+
+          <div class="subscribe-embed">
+
+            <iframe
+              src="https://narrativeforces.substack.com/embed?transparent=1"
+              width="480"
+              height="150"
+              style="border: 0; background: transparent"
+              frameborder="0"
+              scrolling="no"
+              title="Subscribe to Narrative Forces"
+            ></iframe>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer class="site-footer">
+
+    <div>
+      The Narrative Forces Doctrine<br />
+      A. E. Genovese
+    </div>
+
+    <div class="footer-right">
+      Dark Commercial, LLC<br />
+      © 2026 Dark Commercial, LLC. All rights reserved.
+    </div>
+
+  </footer>
+
+  <!-- Cloudflare Web Analytics -->
+
+  <script
+    type="module"
+    src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token":"5c7149e8233f411aa2fe99ac3c36d4e5"}'
+  ></script>
+
+  <!-- End Cloudflare Web Analytics -->
+
 </body>
 </html>
