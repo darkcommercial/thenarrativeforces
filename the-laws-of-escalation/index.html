@@ -357,6 +357,80 @@
       font-weight: 600;
     }
 
+    /* COLLAPSIBLE VOLUME DESCRIPTION */
+
+    .description-expand {
+      margin-top: 30px;
+    }
+
+    .description-expand summary {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      width: fit-content;
+      cursor: pointer;
+      list-style: none;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .description-expand summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .description-expand summary::marker {
+      content: "";
+    }
+
+    .description-expand summary:hover {
+      opacity: 0.6;
+    }
+
+    .description-expand summary:focus-visible {
+      outline: 1px solid var(--black);
+      outline-offset: 6px;
+    }
+
+    .description-toggle-label {
+      padding-bottom: 3px;
+      border-bottom: 1px solid currentColor;
+    }
+
+    .description-expand summary::after {
+      content: "+";
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      font-size: 19px;
+      font-weight: 400;
+      line-height: 1;
+    }
+
+    .description-expand[open] summary::after {
+      content: "−";
+    }
+
+    .description-expand .read-less {
+      display: none;
+    }
+
+    .description-expand[open] .read-more {
+      display: none;
+    }
+
+    .description-expand[open] .read-less {
+      display: inline;
+    }
+
+    .description-expanded-content {
+      margin-top: 28px;
+    }
+
     /* AVAILABILITY */
 
     #availability {
@@ -848,55 +922,77 @@
             <em>But do we understand how it works?</em>
           </p>
 
-          <p>
-            Escalation is more than rising conflict, danger, or intensity.
-            It is a Force with its own progression, one that can’t be
-            rendered simply by “raising the stakes” or making
-            circumstances worse.
-          </p>
+          <!-- EXPANDABLE DESCRIPTION -->
 
-          <p>
-            <strong>The Laws of Escalation</strong> identifies the eight
-            laws that explain how pressure compounds, possibilities narrow,
-            and consequences accumulate until the way things were is no
-            longer the way things can be.
-          </p>
+          <details class="description-expand">
 
-          <p>
-            Drawing on narratives separated by centuries, A. E. Genovese
-            traces these Laws across full arcs, individual sequences,
-            and single scenes, revealing how Escalation happens, why it
-            sometimes fails, and what makes the difference.
-          </p>
+            <summary>
 
-          <p>
-            These Laws aren’t another formula for writing stories.
-            They reveal how circumstances change beneath the events
-            we see, and why some situations escalate while others don't.
-          </p>
+              <span class="description-toggle-label read-more">
+                Read More
+              </span>
 
-          <p>
-            Stories give us a way to see Escalation more clearly, but it
-            doesn’t stop on the page. The same Force is at play in
-            marriages, negotiations, institutions, political crises,
-            natural disasters, and wars. We live through its effects,
-            often without recognizing how much our circumstances are
-            changing, or what those changes will mean.
-          </p>
+              <span class="description-toggle-label read-less">
+                Read Less
+              </span>
 
-          <p>
-            <strong>The Narrative Forces Doctrine</strong> gives us a
-            new way to understand the stories we tell, the events we
-            witness, and the circumstances we live through.
-          </p>
+            </summary>
 
-          <p>
-            Escalation has always been there.
-          </p>
+            <div class="description-expanded-content">
 
-          <p>
-            Now we can see how it works.
-          </p>
+              <p>
+                Escalation is more than rising conflict, danger, or intensity.
+                It is a Force with its own progression, one that can’t be
+                rendered simply by “raising the stakes” or making
+                circumstances worse.
+              </p>
+
+              <p>
+                <strong>The Laws of Escalation</strong> identifies the eight
+                laws that explain how pressure compounds, possibilities narrow,
+                and consequences accumulate until the way things were is no
+                longer the way things can be.
+              </p>
+
+              <p>
+                Drawing on narratives separated by centuries, A. E. Genovese
+                traces these Laws across full arcs, individual sequences,
+                and single scenes, revealing how Escalation happens, why it
+                sometimes fails, and what makes the difference.
+              </p>
+
+              <p>
+                These Laws aren’t another formula for writing stories.
+                They reveal how circumstances change beneath the events
+                we see, and why some situations escalate while others don't.
+              </p>
+
+              <p>
+                Stories give us a way to see Escalation more clearly, but it
+                doesn’t stop on the page. The same Force is at play in
+                marriages, negotiations, institutions, political crises,
+                natural disasters, and wars. We live through its effects,
+                often without recognizing how much our circumstances are
+                changing, or what those changes will mean.
+              </p>
+
+              <p>
+                <strong>The Narrative Forces Doctrine</strong> gives us a
+                new way to understand the stories we tell, the events we
+                witness, and the circumstances we live through.
+              </p>
+
+              <p>
+                Escalation has always been there.
+              </p>
+
+              <p>
+                Now we can see how it works.
+              </p>
+
+            </div>
+
+          </details>
 
         </div>
 
