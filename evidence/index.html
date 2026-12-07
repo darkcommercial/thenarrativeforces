@@ -1,20 +1,791 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>Evidence — The Narrative Forces Doctrine</title>
+  <title>Evidence | The Narrative Forces Doctrine</title>
 
   <meta
     name="description"
-    content="Evidence from The Narrative Forces Doctrine."
+    content="Ongoing investigations into the Narrative Forces, their principles, and their operation in narrative and life."
   />
+
+  <link
+    rel="canonical"
+    href="https://thenarrativeforces.com/evidence/"
+  />
+
+
+  <!-- SOCIAL PREVIEW -->
+
+  <meta property="og:type" content="website" />
+
+  <meta
+    property="og:title"
+    content="Evidence | The Narrative Forces Doctrine"
+  />
+
+  <meta
+    property="og:description"
+    content="The volumes identify the Forces and their principles. Here, those findings are tested against narrative and life."
+  />
+
+  <meta
+    property="og:url"
+    content="https://thenarrativeforces.com/evidence/"
+  />
+
+
+  <!-- FONTS -->
+
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  />
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap"
+    rel="stylesheet"
+  />
+
+
+  <style>
+
+    :root {
+      --ivory: #f3efe6;
+      --black: #111111;
+      --muted: #6d6961;
+      --rule: #c9c2b6;
+      --escalation: #9e1b1b;
+      --max-width: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--ivory);
+      color: var(--black);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus-visible {
+      opacity: 0.6;
+    }
+
+
+    /* ----------------------------------
+       SITE HEADER
+    ---------------------------------- */
+
+    .site-header {
+      width: min(var(--max-width), calc(100% - 48px));
+      margin: 0 auto;
+      padding: 30px 0;
+
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+
+      border-bottom: 1px solid var(--black);
+    }
+
+    .site-title {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .site-nav a[aria-current="page"] {
+      padding-bottom: 3px;
+      border-bottom: 1px solid currentColor;
+    }
+
+
+    /* ----------------------------------
+       MAIN
+    ---------------------------------- */
+
+    main {
+      width: min(var(--max-width), calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+
+    /* ----------------------------------
+       EVIDENCE HERO
+    ---------------------------------- */
+
+    .evidence-hero {
+      padding: 54px 0 76px;
+      border-bottom: 1px solid var(--black);
+    }
+
+    .page-label {
+      margin: 0 0 42px;
+
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .hero-content {
+      max-width: 900px;
+    }
+
+    .hero-title {
+      margin: 0;
+
+      font-family:
+        "Cormorant Garamond",
+        Georgia,
+        "Times New Roman",
+        serif;
+
+      font-size: clamp(48px, 6vw, 82px);
+      font-weight: 400;
+      line-height: 1.04;
+      letter-spacing: -0.025em;
+    }
+
+    .hero-copy {
+      max-width: 720px;
+      margin: 28px 0 0;
+
+      font-family:
+        "Cormorant Garamond",
+        Georgia,
+        "Times New Roman",
+        serif;
+
+      font-size: 25px;
+      font-weight: 400;
+      line-height: 1.45;
+    }
+
+    .hero-copy + .hero-copy {
+      margin-top: 16px;
+    }
+
+
+    /* ----------------------------------
+       EVIDENCE ARCHIVE
+    ---------------------------------- */
+
+    .evidence-archive {
+      border-bottom: 1px solid var(--black);
+    }
+
+    .archive-header {
+      padding: 32px 0 24px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .section-label {
+      margin: 0;
+
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      line-height: 1.5;
+      text-transform: uppercase;
+    }
+
+    .archive-grid {
+      display: grid;
+
+      grid-template-columns:
+        minmax(160px, 1fr)
+        minmax(0, 3fr);
+
+      gap: 60px;
+    }
+
+
+    /* ----------------------------------
+       PRE-PUBLICATION NOTICE
+    ---------------------------------- */
+
+    .archive-notice {
+      padding: 58px 0 64px;
+    }
+
+    .archive-notice p {
+      margin: 0;
+
+      color: var(--muted);
+
+      font-family:
+        "Cormorant Garamond",
+        Georgia,
+        "Times New Roman",
+        serif;
+
+      font-size: 24px;
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.5;
+    }
+
+
+    /* ----------------------------------
+       EVIDENCE ARTICLE LISTINGS
+    ---------------------------------- */
+
+    .evidence-entry {
+      padding: 48px 0 52px;
+    }
+
+    .evidence-entry + .evidence-entry {
+      border-top: 1px solid var(--rule);
+    }
+
+    .entry-meta {
+      padding-top: 7px;
+    }
+
+    .entry-force {
+      margin: 0;
+
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .force-escalation {
+      color: var(--escalation);
+    }
+
+    .entry-date {
+      display: block;
+      margin-top: 14px;
+
+      color: var(--muted);
+
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    .entry-content {
+      min-width: 0;
+      max-width: 760px;
+    }
+
+    .entry-title {
+      margin: 0;
+
+      font-family:
+        "Cormorant Garamond",
+        Georgia,
+        "Times New Roman",
+        serif;
+
+      font-size: clamp(36px, 4.5vw, 54px);
+      font-weight: 400;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+    }
+
+    .entry-author {
+      margin: 20px 0 0;
+
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .entry-description {
+      max-width: 680px;
+      margin: 22px 0 0;
+
+      font-family:
+        "Cormorant Garamond",
+        Georgia,
+        "Times New Roman",
+        serif;
+
+      font-size: 23px;
+      font-weight: 400;
+      line-height: 1.5;
+    }
+
+    .text-link {
+      display: inline-block;
+      margin-top: 28px;
+      padding-bottom: 3px;
+
+      border-bottom: 1px solid currentColor;
+
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+
+    /* ----------------------------------
+       FOLLOW
+    ---------------------------------- */
+
+    .follow {
+      padding: 72px 0;
+      border-bottom: 1px solid var(--black);
+    }
+
+    .follow-content {
+      max-width: 760px;
+      min-width: 0;
+    }
+
+    .follow-content h2 {
+      margin: 0;
+
+      font-family:
+        "Cormorant Garamond",
+        Georgia,
+        "Times New Roman",
+        serif;
+
+      font-size: clamp(38px, 4.8vw, 60px);
+      font-weight: 400;
+      line-height: 1.02;
+      letter-spacing: -0.025em;
+    }
+
+    .follow-copy {
+      max-width: 680px;
+      margin: 24px 0 0;
+
+      font-family:
+        "Cormorant Garamond",
+        Georgia,
+        "Times New Roman",
+        serif;
+
+      font-size: 23px;
+      line-height: 1.5;
+    }
+
+    .subscribe-embed {
+      width: 100%;
+      max-width: 480px;
+      margin-top: 28px;
+      overflow: hidden;
+    }
+
+    .subscribe-embed iframe {
+      display: block;
+      width: 100%;
+      max-width: 480px;
+      height: 150px;
+
+      border: 0;
+      background: transparent;
+    }
+
+
+    /* ----------------------------------
+       FOOTER
+    ---------------------------------- */
+
+    .site-footer {
+      width: min(var(--max-width), calc(100% - 48px));
+      margin: 0 auto;
+      padding: 38px 0 48px;
+
+      display: flex;
+      justify-content: space-between;
+      gap: 32px;
+
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    .footer-right {
+      text-align: right;
+    }
+
+
+    /* ----------------------------------
+       TABLET
+    ---------------------------------- */
+
+    @media (min-width: 761px) and (max-width: 1000px) {
+
+      .archive-grid {
+        grid-template-columns:
+          minmax(130px, 1fr)
+          minmax(0, 3fr);
+
+        gap: 40px;
+      }
+
+    }
+
+
+    /* ----------------------------------
+       MOBILE
+    ---------------------------------- */
+
+    @media (max-width: 760px) {
+
+      .site-header {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .site-nav {
+        width: 100%;
+        gap: 18px;
+        flex-wrap: wrap;
+      }
+
+      .evidence-hero {
+        padding: 42px 0 58px;
+      }
+
+      .page-label {
+        margin-bottom: 34px;
+      }
+
+      .hero-title {
+        font-size: clamp(42px, 9vw, 60px);
+      }
+
+      .hero-copy {
+        font-size: 23px;
+      }
+
+      .archive-header {
+        padding: 28px 0 22px;
+      }
+
+      .archive-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .archive-notice {
+        padding: 44px 0 48px;
+      }
+
+      .archive-notice p {
+        font-size: 23px;
+      }
+
+      .evidence-entry {
+        padding: 36px 0 42px;
+      }
+
+      .entry-meta {
+        padding-top: 0;
+      }
+
+      .entry-date {
+        margin-top: 8px;
+      }
+
+      .entry-title {
+        font-size: clamp(34px, 7.5vw, 46px);
+      }
+
+      .entry-author {
+        margin-top: 16px;
+      }
+
+      .entry-description {
+        margin-top: 18px;
+        font-size: 22px;
+      }
+
+      .follow {
+        padding: 58px 0;
+      }
+
+      .follow-copy {
+        font-size: 22px;
+      }
+
+      .subscribe-embed,
+      .subscribe-embed iframe {
+        max-width: 100%;
+      }
+
+      .site-footer {
+        flex-direction: column;
+      }
+
+      .footer-right {
+        text-align: left;
+      }
+
+    }
+
+
+    /* ----------------------------------
+       SMALL MOBILE
+    ---------------------------------- */
+
+    @media (max-width: 480px) {
+
+      .site-header,
+      main,
+      .site-footer {
+        width: calc(100% - 36px);
+      }
+
+      .hero-title {
+        font-size: clamp(38px, 9.5vw, 48px);
+      }
+
+      .hero-copy {
+        font-size: 22px;
+      }
+
+      .entry-title {
+        font-size: 36px;
+      }
+
+      .entry-description {
+        font-size: 21px;
+      }
+
+      .follow-copy {
+        font-size: 21px;
+      }
+
+    }
+
+  </style>
+
 </head>
 
+
 <body>
+
+
+  <!-- SITE HEADER -->
+
+  <header class="site-header">
+
+    <a class="site-title" href="/">
+      Narrative Forces
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+
+      <a href="/#forces">
+        Forces
+      </a>
+
+      <a href="/evidence/" aria-current="page">
+        Evidence
+      </a>
+
+      <a href="/about/">
+        About
+      </a>
+
+      <a href="/#follow">
+        Follow
+      </a>
+
+    </nav>
+
+  </header>
+
+
   <main>
-    <h1>Evidence</h1>
+
+
+    <!-- EVIDENCE HERO -->
+
+    <section class="evidence-hero">
+
+      <p class="page-label">
+        Evidence
+      </p>
+
+      <div class="hero-content">
+
+        <h1 class="hero-title">
+          A finding must hold.
+        </h1>
+
+        <p class="hero-copy">
+          The volumes identify the Forces and their principles.
+        </p>
+
+        <p class="hero-copy">
+          Here, those findings are tested against narrative and
+          life—revealing their limits, implications, and reach.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- EVIDENCE ARCHIVE -->
+
+    <section
+      class="evidence-archive"
+      aria-labelledby="archive-heading"
+    >
+
+      <header class="archive-header">
+
+        <h2 class="section-label" id="archive-heading">
+          The Archive
+        </h2>
+
+      </header>
+
+
+      <!-- ARCHIVE NOTICE START -->
+
+      <div class="archive-notice">
+
+        <div class="archive-grid">
+
+          <div></div>
+
+          <p>
+            The first Evidence will be published on
+            December 15, 2026.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- ARCHIVE NOTICE END -->
+
+
+      <!-- EVIDENCE ENTRIES START -->
+
+      <!-- EVIDENCE ENTRIES END -->
+
+
+    </section>
+
+
+    <!-- FOLLOW -->
+
+    <section class="follow" id="follow">
+
+      <div class="archive-grid">
+
+        <p class="section-label">
+          Follow
+        </p>
+
+        <div class="follow-content">
+
+          <h2>
+            Subscribe to Narrative Forces
+          </h2>
+
+          <p class="follow-copy">
+            For new Evidence and announcements.
+          </p>
+
+          <div class="subscribe-embed">
+
+            <iframe
+              src="https://narrativeforces.substack.com/embed?transparent=1"
+              width="480"
+              height="150"
+              style="border: 0; background: transparent"
+              frameborder="0"
+              scrolling="no"
+              title="Subscribe to Narrative Forces"
+            ></iframe>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
   </main>
+
+
+  <!-- FOOTER -->
+
+  <footer class="site-footer">
+
+    <div>
+      The Narrative Forces Doctrine<br />
+      A. E. Genovese
+    </div>
+
+    <div class="footer-right">
+
+      <a href="https://darkcommercial.com/">
+        Dark Commercial, LLC
+      </a><br />
+
+      © 2026 Dark Commercial, LLC. All rights reserved.
+
+    </div>
+
+  </footer>
+
+
+  <!-- Cloudflare Web Analytics -->
+
+  <script
+    type="module"
+    src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token":"5c7149e8233f411aa2fe99ac3c36d4e5"}'
+  ></script>
+
+  <!-- End Cloudflare Web Analytics -->
+
+
 </body>
+
 </html>
