@@ -42,11 +42,7 @@ EVIDENCE = [
 
         "author": "A. E. Genovese",
 
-        "description": (
-            "An examination of authorial freedom, inheritance, "
-            "and the conditions under which new pressure "
-            "escalates a narrative."
-        ),
+        "description": "But what makes any of it matter?",
 
         "publish_at": "2026-12-15T06:00:00-08:00",
 
